@@ -1,11 +1,12 @@
-Proyecto: repasogeneral
+Profesores: York
+Descripción del Proyecto
+en esta actividad hicimos un juego de destruir metioritos con una nave
 
-Integrantes: Leon Melgarejo
-
-Descripción: Repositorio con la suite de retos del taller de repaso general. Contiene entregables, manuales y evidencias.
-
-Estructura:
-
-docs/ : Entregables formales y manuales src/ : Código fuente en C++ con main unificado capturas/ : Evidencias de ejecución Cómo usar Compilar con g++:
-
-g++ -std=c++17 -O2 src/main.cpp -o bin/repasogeneral ./bin/repasogeneral
+Integrantes (Grupo N.º __)
+Apellido, Nombre - Leó Melgarejo
+Requisitos e Instalación
+Tener instalado Python 3.12+ C++ y Git.
+Clonar el repositorio:
+git clone http://github.com/letan-doto07/actividad8-programacion-orientada-a-objetos
+Instalar Flask desde la terminal de VSCode:
+pip install flask
