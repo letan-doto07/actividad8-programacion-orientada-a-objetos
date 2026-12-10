@@ -36,4 +36,4 @@ Estructura del repositorio
     └── combate_consola.png         <-- Captura de tu consola con tu nombre y apellido
 Repositorios remotos (Dual-Push)
 GitHub: https://github.com/letan-doto07/actividad8-programacion-orientada-a-objetos
-GitLab: https://gitlab.com/letan-doto07/piedrapapelotijera
+GitLab: https://gitlab.com/algo-group6041647/actividad8-programacion-orientada-a-objetos
