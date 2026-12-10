@@ -19,6 +19,8 @@ g++ -std=c++11 src/main.cpp -o src/.exe
 En Linux/macOS: g++ -std=c++11 src/main.cpp -o juegodenaves && ./piedrapapelotijera. Es importante ejecutar desde la raíz porque el archivo se guarda en data/. Si el equipo no permite compilar se puede usar OnlineGDB.
 
 Estructura del repositorio
+
+```
 /juegodenaves/
 ├── .gitattributes                  <-- Normalización de finales de línea
 ├── .gitignore                      <-- Exclusiones (.exe, *.out, .vscode/)
@@ -34,6 +36,7 @@ Estructura del repositorio
 │   └── main.cpp                    
 └── capturas/                       <-- Evidencias de ejecución (.png)
     └── combate_consola.png         <-- Captura de tu consola con tu nombre y apellido
+```
 Repositorios remotos (Dual-Push)
 GitHub: https://github.com/letan-doto07/actividad8-programacion-orientada-a-objetos
 GitLab: https://gitlab.com/algo-group6041647/actividad8-programacion-orientada-a-objetos
