@@ -1,15 +1,31 @@
-# Ignorar archivos temporales y binarios del proyecto
 
+# --- PYTHON (Archivos temporales) ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Archivos binarios de compilación en C++
+bin/
 *.exe
 *.out
 *.o
-*.obj
-*.dll
-*.so
-*.dylib
-*.log
-*.tmp
-*.bak
-*.swp
+
+# --- VS CODE (Configuraciones de entorno) ---
 .vscode/
 .DS_Store
+
+# --- WINDOWS (Basura del sistema) ---
+Thumbs.db
+desktop.ini
+
+# --- EXCLUSIONES CRÍTICAS LPR ---
+# No subir archivos ejecutables ni pesados
+*.exe
+*.msi
+*.bin
+*.pdf_preview (temporales)
+
+# --- CARPETAS DE DATOS TEMPORALES ---
+/backend/__pycache__/
